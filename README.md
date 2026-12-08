@@ -4,6 +4,8 @@ Starter material for the **hackathon** and **Qubit Quest** at the Qiskit Fall Fe
 
 This year's Fall Fest theme is *A decade of quantum on the cloud*: ten years since IBM put the first quantum computer online for anyone to use.
 
+**My role:** I was the lead organiser of Qiskit Fall Fest 2026 at IIIT-Delhi for Quantica.
+
 ## Three ways to take part
 
 | | Hackathon | Qubit Quest | Research poster showcase |
